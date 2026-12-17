@@ -1,0 +1,9 @@
+{
+  "areas": {
+    "ask": {
+      "description": "Ask's formula",
+      "paths": ["Formula/ask.rb"]
+    }
+  },
+  "platforms": ["macOS", "Linux"]
+}
