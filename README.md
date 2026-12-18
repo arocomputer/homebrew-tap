@@ -25,3 +25,5 @@ and tests each formula on macOS and Linux as people will.
 
 Problems with a tool belong in its own repository, such as
 [arocomputer/ask](https://github.com/arocomputer/ask/issues).
+
+The formulas are under the [BSD 2-Clause License](LICENSE), as Homebrew's are; each tool keeps its own license.
