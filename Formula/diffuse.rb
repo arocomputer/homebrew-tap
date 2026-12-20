@@ -13,23 +13,23 @@ class Diffuse < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/arocomputer/diffuse/releases/download/v0.1.0/diffuse_v0.1.0_darwin_arm64.tar.gz"
-      sha256 "003a1ff9c1cc8200a235c6d97c1ecb83edc26cebd2104bbf2ce2dbd6dee8edc4"
+      url "https://github.com/arocomputer/diffuse/releases/download/v0.1.1/diffuse_v0.1.1_darwin_arm64.tar.gz"
+      sha256 "f5b549cca440df88c3ba9f0244265fd2e3b22363cdd203e4b756263e218388b8"
     end
     on_intel do
-      url "https://github.com/arocomputer/diffuse/releases/download/v0.1.0/diffuse_v0.1.0_darwin_amd64.tar.gz"
-      sha256 "7abd63f9cec4531c872d609169425d168e4aa61c640d718a9acb941481a489e5"
+      url "https://github.com/arocomputer/diffuse/releases/download/v0.1.1/diffuse_v0.1.1_darwin_amd64.tar.gz"
+      sha256 "b26aee2fb5403718c19e970df046e42d3682ef0f5c42d370bd4d590365aff377"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/arocomputer/diffuse/releases/download/v0.1.0/diffuse_v0.1.0_linux_arm64.tar.gz"
-      sha256 "979ec085021e42c446b5a8a857c37bc3f5c0fe30022d3d789703f509765c2ca9"
+      url "https://github.com/arocomputer/diffuse/releases/download/v0.1.1/diffuse_v0.1.1_linux_arm64.tar.gz"
+      sha256 "675e1751a5f52679eac5cfc4dce47971553c74abb0d370f20bdc2f2879495bc6"
     end
     on_intel do
-      url "https://github.com/arocomputer/diffuse/releases/download/v0.1.0/diffuse_v0.1.0_linux_amd64.tar.gz"
-      sha256 "2a8657f580aad0b8c15b8eba0913e8c19d209ceb414decc29b2d68ccde22a2a2"
+      url "https://github.com/arocomputer/diffuse/releases/download/v0.1.1/diffuse_v0.1.1_linux_amd64.tar.gz"
+      sha256 "f02b8b371ea21674e135d0a83ea351eec4968992da44ca04e6cfab44e1f19c8b"
     end
   end
 
@@ -40,7 +40,7 @@ class Diffuse < Formula
 
   def caveats
     <<~EOS
-      Reviews need Git and Bun on PATH. Next: diffuse login
+      Reviews need Git on PATH. Next: diffuse login
     EOS
   end
 
